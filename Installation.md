@@ -8,6 +8,7 @@ Follow these steps if you are the first team member setting up the tool:
 2. Extract the `AlmostPacked.jar` and the setup scripts from the `scripts` folder.
 3. Drop the files into your modpack profile folder root (where `minecraftinstance.json` is located) or a sub-folder of your choice for better organization.
 4. Open a terminal, change the directory to the modpack folder and run the install script.
+   - if you get an `/bin/bash^M: bad interpreter` error, run `sed -i -e 's/\r$//' setup.sh`
    - it doesn't matter if the tool files are located in a sub-folder or not, the script will automatically detect it
    - this will setup the git hooks in the `.git/hooks` folder so if you are using another folder for your hooks, move the files manually after creation
    - when the setup is done, the script will automatically start the tool for the initial data creation
@@ -22,6 +23,7 @@ Follow these steps if you are a team member pulling the tool from the repository
 1. Make sure your local repository folder is the same as your launcher instance profile folder.
 2. Pull the latest changes from the remote repository.
 3. Open a terminal, change the directory to the modpack folder and run the install script.
+   - if you get an `/bin/bash^M: bad interpreter` error, run `sed -i -e 's/\r$//' setup.sh`
    - it doesn't matter if the tool files are located in a sub-folder or not, the script will automatically detect it
    - this will setup the git hooks in the `.git/hooks` folder so if you are using another folder for your hooks, move the files manually after creation
    - when the setup is done, the script will automatically start the tool for the initial data creation
