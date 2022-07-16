@@ -1,4 +1,0 @@
-- [Home](Home.md)
-- [Explanation](Explanation.md)
-- [Functionality](Functionality.md)
-- [Installation](Installation.md)
