@@ -62,6 +62,9 @@ Default config with explanation:
     "prettyJson": true,
     // the max amount of concurrent mod downloads
     "concurrentDownloads": 10,
+    // lets the push hook fail if changes were made to the sync file
+    // allows you to push the sync file to the same commit as the original
+    "failOnChange": true,
     // whether the dev mode is enabled which logs more
     // information to the console
     "devMode": false
