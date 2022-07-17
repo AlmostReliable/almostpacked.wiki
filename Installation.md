@@ -22,6 +22,8 @@ Follow these steps if you are the first team member setting up the tool:
 Follow these steps if you are a team member pulling the tool from the repository:
 1. Make sure your local repository folder is the same as your launcher instance profile folder.
 2. Pull the latest changes from the remote repository.
+3. Make sure you don't have the *Edit Profile* screen opened in your launcher.
+   - we tested it multiple times and the initial installation works best if you open the modpack overview page of the launcher
 3. Open a terminal, change the directory to the modpack folder and run the install script.
    - if you get an `/bin/bash^M: bad interpreter` error, run `sed -i -e 's/\r$//' setup.sh`
    - it doesn't matter if the tool files are located in a sub-folder or not, the script will automatically detect it
